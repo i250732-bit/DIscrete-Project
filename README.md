@@ -143,7 +143,7 @@ A swap keeps every degree: a and c each still send one edge, and b and d each st
 
 **T7. Chart**
 
-![Triad Z-scores (R = 1949)](results/zscores_R1949.png)
+![Triad Z-scores (R = 1949)](C:\Users\shifa\Desktop\New folder (4)\results)
 
 ## T8. How the two departments communicate differently
 
