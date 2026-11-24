@@ -20,8 +20,8 @@ R is the sum of the last 4 digits of every member's roll number: 732 + 164 + 105
 |---|---|---|
 | R | 732 + 164 + 1053 | 1949 |
 | Pair number | R mod 190 | 49, which is pair (2, 15) in the lexicographic list of 190 pairs |
-| Department A | top-20[2] | Dept ___ (___ internal edges) |
-| Department B | top-20[15] | Dept ___ (___ internal edges) |
+| Department A | top-20[2] | Dept 7 ( 679 internal edges) |
+| Department B | top-20[15] | Dept 9 ( 146 internal edges) |
 | Random networks | 20 + (R mod 31) | 47 |
 | Swap attempts per network | (5 + (R mod 6)) x number of edges | 10 x number of edges |
 | Random seed | R | 1949 (random network *i* uses seed 1949 + *i*, for *i* = 0 to 46) |
