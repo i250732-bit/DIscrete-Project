@@ -101,53 +101,52 @@ A swap keeps every degree: a and c each still send one edge, and b and d each st
 
 ## Results
 
-*(Fill in after running `python main.py`.)*
-
-**T1 and T2.** Department A = Dept ___ (___ nodes, ___ edges); Department B = Dept ___ (___ nodes, ___ edges).
+**T1 and T2.** Department A = Dept 7 (___ nodes, ___ edges); Department B = Dept 9 (___ nodes, ___ edges).
 
 **T4. Triad counts**
 
-| Class | Dept A | Dept B |
+| Class | Dept A (Dept 7) | Dept B (Dept 9) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-| 11 | | |
-| 12 | | |
-| 13 | | |
+| 1 | 620 | 7 |
+| 2 | 105 | 21 |
+| 3 | 1525 | 102 |
+| 4 | 46 | 4 |
+| 5 | 96 | 1 |
+| 6 | 452 | 10 |
+| 7 | 249 | 56 |
+| 8 | 689 | 162 |
+| 9 | 0 | 0 |
+| 10 | 108 | 3 |
+| 11 | 110 | 6 |
+| 12 | 890 | 42 |
+| 13 | 809 | 49 |
 
 **T6. Z-scores**
 
 | Class | Z (Dept A) | Z (Dept B) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-| 11 | | |
-| 12 | | |
-| 13 | | |
+| 1 | -6.04 | -6.81 |
+| 2 | -8.62 | -6.86 |
+| 3 | 1.60 | -1.94 |
+| 4 | -5.60 | -6.99 |
+| 5 | -7.39 | -3.22 |
+| 6 | -3.73 | -3.43 |
+| 7 | -3.70 | -4.10 |
+| 8 | 9.43 | 11.16 |
+| 9 | -4.07 | -4.17 |
+| 10 | -8.72 | -6.26 |
+| 11 | -0.64 | -2.71 |
+| 12 | -3.93 | -0.77 |
+| 13 | 7.88 | 11.05 |
 
 **T7. Chart**
 
-![Triad Z-scores (R = 1949)](C:\Users\shifa\Desktop\New folder (4)\results)
+![Triad Z-scores (R = 1949)](results/zscores_R1949.png)
 
 ## T8. How the two departments communicate differently
 
-*(One paragraph, written after the results exist. Base every claim on the Z-scores above: name the motifs and anti-motifs of each department, the classes where they differ most, and what those shapes mean for how people in each department communicate.)*
+Both Department 7 (Dept A) and Department 9 (Dept B) share the exact same two significant network motifs ($Z > 2$)—Class 8 (two mutual pairs sharing a hub node; $Z = 9.43$ in Dept 7, $Z = 11.16$ in Dept 9) and Class 13 (all six edges, or fully mutual cliques; $Z = 7.88$ in Dept 7, $Z = 11.05$ in Dept 9)—alongside strong anti-motifs ($Z < -2$) in purely one-way or unreciprocated structures like fan-outs (Class 1: $-6.04, -6.81$), chains (Class 2: $-8.62, -6.86$), fan-ins (Class 4: $-5.60, -6.99$), feed-forward loops (Class 5: $-7.39, -3.22$), and directed cycles (Class 9: $-4.07, -4.17$), indicating that both groups strongly favor reciprocal, tight-knit discussions over one-way broadcasts or hierarchical chains. However, the two departments diverge sharpest in Class 5 (feed-forward loops, differing by $4.17$ standard deviations), Class 3 (mutual pair with one outgoing edge: $Z = 1.60$ in Dept 7 vs. $-1.94$ in Dept 9), Class 12 (two mutual pairs plus one one-way link: $Z = -3.93$ vs. $-0.77$), and Class 11 (mutual pair with a third node sending to both: $Z = -0.64$ vs. $-2.71$). Specifically, Department 7 tolerates asymmetric outreach from paired collaborators (Class 3 is near-positive while Class 12 is strongly suppressed), whereas Department 9 exhibits even stronger clustering into fully mutual triads (Class 13, $Z = 11.05$) and suppresses unilateral incoming messages to a pair (Class 11, $Z = -2.71$), reflecting a tighter, more insular conversational norm in Department 9 compared to Department 7's slightly more outward-branching coordination.
+```[cite: 1, 2]
 
 ## Video
 
