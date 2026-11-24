@@ -101,7 +101,7 @@ A swap keeps every degree: a and c each still send one edge, and b and d each st
 
 ## Results
 
-**T1 and T2.** Department A = Dept 7 (___ nodes, ___ edges); Department B = Dept 9 (___ nodes, ___ edges).
+**T1 and T2.** Department A = Dept 7 ( 51 nodes, 679 edges); Department B = Dept 9 ( 32 nodes, 146 edges).
 
 **T4. Triad counts**
 
